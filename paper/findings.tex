@@ -1,0 +1,60 @@
+\input{tables}
+\section{Experimental Results and Discussion}
+\subsection{Measurement validity}
+Only one of 18 initial pilot windows yielded a usable battery estimate. The battery telemetry often repeated the same reading across an entire phase. We therefore checked chip telemetry for repeatability before the main experiment. In a same-seed BERT replay, predicted classes matched and the maximum absolute logit change was $3.28\times10^{-6}$. This check supports repeatability of that calibration case without assuming bitwise determinism.
+
+All 45 external-power fits completed. Recomputing metrics from the stored logits reproduced every score. The power samples covered all 135 phase windows in full. We report arithmetic means and sample standard deviations across five fits. For paired comparisons we first subtract the BERT value at the same seed. 
+
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{fit.pdf}
+\caption{Scaling with the number of labeled training reviews. Symbols denote means and bars show one sample standard deviation across five fits. Training uses one epoch, so the number of updates also increases.}
+\label{fig:fit}
+\end{figure*}
+\subsection{Predictive return on additional training}
+All three models improved in mean positive-class $F_1$ as the training set grew (Table~\ref{tab:quality}, Fig.~\ref{fig:fit}). From 512 to 2048 examples, the increases were 18.28 percentage points for BERT, 12.42 for DistilBERT and 16.65 for ALBERT. The ordering at small sizes was less stable than the means suggest. At 1024 examples ALBERT's recall had a standard deviation of 29.03 points. For seed 11, ALBERT identified only 196 of 1024 positives at this size, with 26 false positives. Its precision of 88.29 percent accompanied recall of just 19.14 percent. The four other seeds identified between 734 and 913 positives. We retained the low-recall run because its losses were finite and both the head and encoder weights changed. No fit produced single-class predictions.
+
+At 2048 examples, BERT achieved the highest mean accuracy and $F_1$. DistilBERT's recall was 6.04 points higher but its precision was 6.31 points lower. The resulting small mean $F_1$ gap conceals an important choice for a user who values avoiding false positives. The paired DistilBERT difference ranged from $-2.54$ to $+3.88$ points. ALBERT's mean difference was $-2.72\pm3.65$ points, ranging from $-7.64$ to $+2.22$. The paired 95\% interval for DistilBERT minus BERT spans $-3.46$ to $+2.75$ points. These data cannot establish equivalence. Removing the repeated test text's extra copy changed no run's $F_1$ by more than 0.07 points.
+
+\subsection{Training work and energy}
+Quadrupling the training count multiplied mean time by 4.10 for BERT, 4.24 for DistilBERT and 4.27 for ALBERT (Table~\ref{tab:train}). This is close to the fourfold growth in updates. Mean chip energy grew by factors of 3.95, 3.43 and 3.87, respectively. The divergence was clearest for DistilBERT, whose mean phase power fell from 12.70 to 10.28 W. Treating power as constant would have obscured this difference.
+
+At the largest size, DistilBERT saved $33.96\pm7.45$ s and $374.28\pm94.13$ J per fit relative to BERT. All five paired energy savings were positive, ranging from 327.99 to 542.50 J. The observed time ratio of 0.53 is close to the block MAC ratio of 0.50. In contrast, ALBERT took $5.32\pm7.84$ s longer on average. Its mean energy difference of $-17.65\pm74.44$ J varied in sign. Lower mean power partly offset the longer execution. The smaller optimizer state did not produce a clear end-to-end time saving.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{predict.pdf}
+\caption{Prediction as the test prefix grows, with training fixed at 2048 examples. Bars show one sample standard deviation. The driver allocation curves overlap near 1.01 GiB and refer to a broader scope than live tensors.}
+\label{fig:predict}
+\end{figure*}
+\subsection{Prediction workload and allocation}
+When only training size changed, mean time for the fixed test pass changed by less than 5 percent between the smallest and largest fits for every model (Table~\ref{tab:evaluate}). Changing the prediction workload itself had a different effect. Increasing the pass from 256 to 2048 reviews multiplied time by 7.97, 7.92 and 8.18 for BERT, DistilBERT and ALBERT, respectively (Fig.~\ref{fig:predict}). This distinction separates the cost of processing more reviews from the effect of learning from more reviews.
+
+At the largest training size, DistilBERT saved $10.06\pm1.94$ s and $105.01\pm19.41$ J per full pass relative to BERT. ALBERT added $5.64\pm1.86$ s and $35.57\pm15.30$ J. For DistilBERT minus BERT the paired intervals were $[-491,-257]$ J per fit and $[-129,-81]$ J per pass. All ten adjusted sign-flip probabilities were at least 0.625. Even five differences in the same direction give a minimum unadjusted two-sided probability of $2/32$. The intervals rely on stronger distributional assumptions.
+
+For ALBERT the increase in prediction energy held for all five pairs on the composite channel. The mean GPU estimates alone were nearly identical for ALBERT and BERT (157.8 and 158.3 J). The composite difference therefore cannot be attributed solely to GPU activity.
+
+ALBERT used less live tensor memory. At the largest fit, the mean sampled ALBERT prediction peak was 0.07 GiB compared with BERT's 0.43 GiB. Their process RSS peaks were much closer. During training, the broader Metal driver allocation reached mean sampled peaks of 3.03, 2.03 and 2.06 GiB for BERT, DistilBERT and ALBERT. Shared weights leave the activation history of twelve applications in the learning graph. Polling at 250 ms can also miss short-lived activations. The high spread in the smallest ALBERT training tensor peak warrants particular caution.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{tradeoff.pdf}
+\caption{Mean positive-class F1 versus estimated chip energy at 2048 training examples. Bars show marginal sample standard deviations. Higher and farther left is preferable. Paired differences are reported in the text.}
+\label{fig:trade}
+\end{figure*}
+\subsection{Choice under deployment constraints}
+We define dominance within a training size as no worse mean $F_1$, phase time, chip energy and peak RSS, with strict improvement in at least one. DistilBERT alone was nondominated for training at 512 and 1024 reviews. At 2048 reviews both BERT and DistilBERT were nondominated for training and prediction, including in all five seed-level comparisons. ALBERT was on the training frontier for one seed and on the prediction frontier for none at this size. A constraint on live tensor storage instead of RSS could favor ALBERT.
+
+For the 2048-example fits, BERT's additional estimated chip energy relative to DistilBERT is approximately $374.28+0.0513q$ J for one fit and $q$ batched predictions (Fig.~\ref{fig:trade}). At 20,480 reviews, one fit plus ten passes projects to 1.47 kJ for DistilBERT, 2.90 kJ for BERT and 3.23 kJ for ALBERT. Both terms are positive, so BERT never recovers its premium under these assumptions. Its 1.98-point mean accuracy advantage may still justify that cost where precision matters. The linear projection assumes unchanged batch utilization and excludes loading, preprocessing and idle time.
+
+\subsection{Exploratory length study and limitations}
+At 96 positions, 92.7\% of BERT and DistilBERT test reviews and 93.1\% of ALBERT reviews were truncated. We varied both training and evaluation caps (96, 128, 256) on the same 512 training and 2048 test reviews with seeds 11, 37 and 71. These 27 fits use fresh controls and remain separate from the core.
+
+At 256 versus 96 positions, retained test tokens rose from roughly 30\% to 66--67\%. Mean $F_1$ rose by 19.87, 10.42 and 20.63 points for BERT, DistilBERT and ALBERT. All nine differences were positive, but ALBERT's gains ranged from 6.99 to 47.42 points. Omitting its seed-37 pair across a session interruption raised its mean gain to 27.21 points. Mean prediction time ratios were 2.99, 3.12 and 2.39 versus 2.76 for block work. The supplement reports each cap.
+
+Repeated test use, three seeds and joint changes to learning and scoring limit interpretation. The core also fixes one split and recipe, couples training size to updates and cannot exclude thermal drift or background activity.
+
+\section{Conclusion and Future Work}
+At 96 positions on this M5, BERT gained 0.35 mean $F_1$ points over DistilBERT at 2048 training reviews for roughly twice the estimated energy in each phase. Its higher precision may warrant that cost. ALBERT had fewer parameters but slower prediction. A follow-up should vary training and prediction lengths independently, hold the number of updates fixed in a second training comparison and validate the chip estimates against an external meter.
+
+\section*{Disclosure}
+{\looseness=-1
+ChatGPT and Codex were used as research assistance tools throughout the study, including study design, implementation, experimentation, analysis, and manuscript preparation. All reported experimental measurements are based on archived runs.\par}

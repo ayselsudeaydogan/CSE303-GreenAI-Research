@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<project>/src/benchmark.py", line 303, in <module>
+    main()
+    ~~~~^^
+  File "<project>/src/benchmark.py", line 296, in main
+    run(args, cfg, args.output)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/src/benchmark.py", line 187, in run
+    raise RuntimeError('MPS unavailable on this worker')
+RuntimeError: MPS unavailable on this worker

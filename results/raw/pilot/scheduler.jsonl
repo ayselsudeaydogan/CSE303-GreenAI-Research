@@ -1,0 +1,24 @@
+{"event": "start", "time": "2026-12-12T18:52:21.921010+03:00", "model": "bert", "size": 128, "seed": 901, "output": "results/raw/pilot/bert-n128-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:24.266970+03:00", "model": "bert", "size": 128, "seed": 901, "output": "results/raw/pilot/bert-n128-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:24.267462+03:00", "model": "albert", "size": 128, "seed": 901, "output": "results/raw/pilot/albert-n128-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:25.771181+03:00", "model": "albert", "size": 128, "seed": 901, "output": "results/raw/pilot/albert-n128-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:25.771737+03:00", "model": "albert", "size": 32, "seed": 901, "output": "results/raw/pilot/albert-n32-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:27.288529+03:00", "model": "albert", "size": 32, "seed": 901, "output": "results/raw/pilot/albert-n32-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:27.289087+03:00", "model": "bert", "size": 32, "seed": 901, "output": "results/raw/pilot/bert-n32-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:28.802988+03:00", "model": "bert", "size": 32, "seed": 901, "output": "results/raw/pilot/bert-n32-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:28.803475+03:00", "model": "distilbert", "size": 32, "seed": 901, "output": "results/raw/pilot/distilbert-n32-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:30.307417+03:00", "model": "distilbert", "size": 32, "seed": 901, "output": "results/raw/pilot/distilbert-n32-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:30.308014+03:00", "model": "distilbert", "size": 128, "seed": 901, "output": "results/raw/pilot/distilbert-n128-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:52:31.832121+03:00", "model": "distilbert", "size": 128, "seed": 901, "output": "results/raw/pilot/distilbert-n128-seed901-attempt1", "returncode": 1}
+{"event": "start", "time": "2026-12-12T18:52:48.075171+03:00", "model": "bert", "size": 128, "seed": 901, "output": "results/raw/pilot/bert-n128-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:53:19.301386+03:00", "model": "bert", "size": 128, "seed": 901, "output": "results/raw/pilot/bert-n128-seed901-attempt2", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:53:19.302272+03:00", "model": "albert", "size": 128, "seed": 901, "output": "results/raw/pilot/albert-n128-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:53:48.410647+03:00", "model": "albert", "size": 128, "seed": 901, "output": "results/raw/pilot/albert-n128-seed901-attempt2", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:53:48.411159+03:00", "model": "albert", "size": 32, "seed": 901, "output": "results/raw/pilot/albert-n32-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:53:59.804646+03:00", "model": "albert", "size": 32, "seed": 901, "output": "results/raw/pilot/albert-n32-seed901-attempt2", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:53:59.805310+03:00", "model": "bert", "size": 32, "seed": 901, "output": "results/raw/pilot/bert-n32-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:54:10.805114+03:00", "model": "bert", "size": 32, "seed": 901, "output": "results/raw/pilot/bert-n32-seed901-attempt2", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:54:10.805655+03:00", "model": "distilbert", "size": 32, "seed": 901, "output": "results/raw/pilot/distilbert-n32-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:54:20.457019+03:00", "model": "distilbert", "size": 32, "seed": 901, "output": "results/raw/pilot/distilbert-n32-seed901-attempt2", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:54:20.457553+03:00", "model": "distilbert", "size": 128, "seed": 901, "output": "results/raw/pilot/distilbert-n128-seed901-attempt2"}
+{"event": "finish", "time": "2026-12-12T18:54:44.517704+03:00", "model": "distilbert", "size": 128, "seed": 901, "output": "results/raw/pilot/distilbert-n128-seed901-attempt2", "returncode": 0}

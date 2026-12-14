@@ -1,0 +1,18 @@
+{"event": "start", "time": "2026-12-12T20:45:44.845233+03:00", "model": "distilbert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/distilbert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:46:17.149216+03:00", "model": "distilbert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/distilbert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T20:49:47.185650+03:00", "model": "albert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/albert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:50:35.467080+03:00", "model": "albert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/albert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T20:53:19.124536+03:00", "model": "bert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/bert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:54:21.291535+03:00", "model": "bert", "size": 512, "seed": 11, "output": "results/raw/sequence_96_ac/bert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T21:18:55.966194+03:00", "model": "bert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/bert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T21:19:56.169263+03:00", "model": "bert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/bert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T21:19:56.205323+03:00", "model": "albert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/albert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T21:21:01.698801+03:00", "model": "albert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/albert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T23:23:45.531552+03:00", "model": "distilbert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/distilbert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T23:24:17.474200+03:00", "model": "distilbert", "size": 512, "seed": 37, "output": "results/raw/sequence_96_ac/distilbert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T23:24:46.392501+03:00", "model": "distilbert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/distilbert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T23:25:18.509713+03:00", "model": "distilbert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/distilbert-n512-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T23:29:09.564593+03:00", "model": "albert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/albert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T23:29:56.486256+03:00", "model": "albert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/albert-n512-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T23:31:44.152914+03:00", "model": "bert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/bert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T23:32:28.734728+03:00", "model": "bert", "size": 512, "seed": 71, "output": "results/raw/sequence_96_ac/bert-n512-seed71-attempt1", "returncode": 0}

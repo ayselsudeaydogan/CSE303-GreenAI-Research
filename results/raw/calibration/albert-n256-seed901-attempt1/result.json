@@ -1,0 +1,261 @@
+{
+  "config": {
+    "name": "calibration",
+    "models": [
+      "bert",
+      "distilbert",
+      "albert"
+    ],
+    "sizes": [
+      256
+    ],
+    "seeds": [
+      901
+    ],
+    "split_seed": 303,
+    "heldout_size": 256,
+    "device": "mps",
+    "max_length": 96,
+    "train_batch": 16,
+    "eval_batch": 16,
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "cpu_threads": 4,
+    "eval_partition": "pilot_validation",
+    "inference_sizes": [],
+    "min_inference_seconds": 10,
+    "battery_interval_seconds": 0.25,
+    "warmup_batches": 2,
+    "membership_seed": 304,
+    "eval_count": 256,
+    "idle_seconds": 3,
+    "soc_interval_seconds": 0.25,
+    "soc_executable": ".cache/macmon/macmon",
+    "grad_norm_cap": 1.0
+  },
+  "model": "albert",
+  "size": 256,
+  "seed": 901,
+  "device": "mps",
+  "parameters": 11685122,
+  "trainable_parameters": 11685122,
+  "model_config": {
+    "return_dict": true,
+    "output_hidden_states": false,
+    "torchscript": false,
+    "dtype": "float32",
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "architectures": [
+      "AlbertForMaskedLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "task_specific_params": null,
+    "problem_type": null,
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": 2,
+    "pad_token_id": 0,
+    "eos_token_id": 3,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "_name_or_path": ".cache/assets/albert",
+    "transformers_version": "4.57.6",
+    "down_scale_factor": 1,
+    "gap_size": 0,
+    "model_type": "albert",
+    "net_structure_type": 0,
+    "num_memory_blocks": 0,
+    "tf_legacy_loss": false,
+    "use_bfloat16": false,
+    "vocab_size": 30000,
+    "embedding_size": 128,
+    "hidden_size": 768,
+    "num_hidden_layers": 12,
+    "num_hidden_groups": 1,
+    "num_attention_heads": 12,
+    "inner_group_num": 1,
+    "hidden_act": "gelu_new",
+    "intermediate_size": 3072,
+    "hidden_dropout_prob": 0,
+    "attention_probs_dropout_prob": 0,
+    "max_position_embeddings": 512,
+    "type_vocab_size": 2,
+    "initializer_range": 0.02,
+    "layer_norm_eps": 1e-12,
+    "classifier_dropout_prob": 0.1,
+    "position_embedding_type": "absolute",
+    "output_attentions": false
+  },
+  "checkpoint_loading": {
+    "missing_keys": [
+      "classifier.bias",
+      "classifier.weight"
+    ],
+    "unexpected_keys": [
+      "predictions.LayerNorm.bias",
+      "predictions.LayerNorm.weight",
+      "predictions.bias",
+      "predictions.decoder.bias",
+      "predictions.dense.bias",
+      "predictions.dense.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "pid": 14123,
+  "started_unix": 1797091000.760469,
+  "phases": {
+    "train": {
+      "seconds": 7.05828941600339,
+      "start": 48620.676578,
+      "end": 48627.734867416,
+      "peak_sampled_rss_bytes": 901742592,
+      "peak_sampled_mps_tensor_bytes": 187450624,
+      "peak_sampled_mps_driver_bytes": 2213298176,
+      "baseline_rss_bytes": 721223680,
+      "peak_swap_used_bytes": 403636224,
+      "power_states": [
+        "(False, False)"
+      ],
+      "soc_energy": {
+        "coverage_fraction": 1.0,
+        "intervals": 29,
+        "edge_overlap_s": 0.3050716678626486,
+        "estimate_j": 109.65838737597231,
+        "average_w": 15.536113768208741,
+        "gpu_j": 80.86876172956833,
+        "cpu_estimate_j": 7.028277590774143,
+        "memory_estimate_j": 20.021572960112167
+      },
+      "process_lifetime_peak_rss_bytes": 901758976,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 256,
+      "nonpadding_tokens": 24104,
+      "padded_tokens": 24576,
+      "steps": 16
+    },
+    "evaluate": {
+      "seconds": 11.452658041998802,
+      "start": 48628.431205791,
+      "end": 48639.883863833,
+      "peak_sampled_rss_bytes": 903102464,
+      "peak_sampled_mps_tensor_bytes": 85433856,
+      "peak_sampled_mps_driver_bytes": 1089159168,
+      "baseline_rss_bytes": 902676480,
+      "peak_swap_used_bytes": 403636224,
+      "power_states": [
+        "(False, False)"
+      ],
+      "soc_energy": {
+        "coverage_fraction": 1.0,
+        "intervals": 47,
+        "edge_overlap_s": 0.20383681954990607,
+        "estimate_j": 198.16891720925148,
+        "average_w": 17.30331216408742,
+        "gpu_j": 151.43620817434282,
+        "cpu_estimate_j": 10.661093755374042,
+        "memory_estimate_j": 31.84705724475815
+      },
+      "process_lifetime_peak_rss_bytes": 903118848,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 1280,
+      "repeats_in_window": 5,
+      "nonpadding_tokens": 121935,
+      "padded_tokens": 122880
+    }
+  },
+  "training_completed": true,
+  "status": "complete",
+  "split": {
+    "isolation": {
+      "match": "exact UTF-8 SHA-256",
+      "train_rows": 25000,
+      "test_rows": 25000,
+      "train_unique_strings": 24904,
+      "test_unique_strings": 24801,
+      "shared_unique_strings": 123,
+      "excluded_cross_partition_train_rows": 123,
+      "excluded_conflicting_label_train_rows": 0,
+      "excluded_same_label_duplicate_train_rows": 96,
+      "retained_train_rows": 24781,
+      "retained_label_counts": [
+        12337,
+        12444
+      ]
+    },
+    "train_index_sha256": "867503bb790c097c96d90ca8917e8b9440a5acc1e6b3c2cbd12010fa160bc288",
+    "evaluation_index_sha256": "9f7c9ee9cb92d91cf1d001470a325162818908299d04c4f8bc39fb0f25218a71",
+    "evaluation_distinct_texts": 256
+  },
+  "pre_train_idle_soc": {
+    "coverage_fraction": 1.0,
+    "intervals": 12,
+    "edge_overlap_s": 0.5013546629270422,
+    "estimate_j": 2.8310785592591685,
+    "average_w": 0.9434261257662,
+    "gpu_j": 0.11770209051287313,
+    "cpu_estimate_j": 1.5295521478369762,
+    "memory_estimate_j": 0.6070465767525774
+  },
+  "verified_weight_update_max_abs_delta": {
+    "albert.embeddings.word_embeddings.weight": 0.00027288496494293213,
+    "classifier.weight": 0.00021061301231384277
+  },
+  "metrics": {
+    "accuracy": 0.6796875,
+    "precision": 0.6533333333333333,
+    "recall": 0.765625,
+    "f1": 0.7050359712230215,
+    "tn": 76,
+    "fp": 52,
+    "fn": 30,
+    "tp": 98
+  }
+}

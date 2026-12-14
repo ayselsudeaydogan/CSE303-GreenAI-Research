@@ -1,0 +1,64 @@
+\documentclass[onecolumn,10pt,letterpaper]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath,fontspec}
+\setmainfont{Times New Roman}
+\setlength{\textwidth}{6.7in}
+\setlength{\oddsidemargin}{-0.08in}
+\setlength{\textheight}{9.1in}
+\setlength{\topmargin}{-0.38in}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\large\bfseries CSE303 Green AI research}\\[3pt]
+{\LARGE\bfseries Technical appendix}\\[4pt]
+\textit{Supplement to Time, Memory, Energy and F1 of BERT, DistilBERT and ALBERT for IMDb Sentiment Classification}
+
+\section*{Paired uncertainty in the confirmatory cohort}
+The confirmatory comparison contains 45 fine-tuning runs and 135 accepted measurement windows. It uses five paired seeds per model and training size. Figure~\ref{fig:paired} gives the original model contrasts at 2,048 training reviews. Points are matched seed differences, and bars give conditional 95\% $t$ intervals. Those intervals assume approximately normal paired differences and a fixed dataset and measurement design. Repeated prediction passes improve phase coverage but do not create additional seed replicates. All ten two-sided sign-flip tests use the matched seed as the unit. With five pairs and sign symmetry the smallest possible two-sided $p$ value is 0.0625. Holm adjustment addresses the ten contrasts as one family. The supplementary statistical analysis is retrospective, and no equivalence margin was set.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{../../figures/v2/paired_core_effects.pdf}
+\caption{Paired model differences from BERT. Dots show the five seed pairs. The review bootstrap and exact tests are recorded separately from the intervals.}
+\label{fig:paired}
+\end{figure}
+
+The review sensitivity bootstrap resamples exact-text-unique evaluation rows within class and applies the same resampling weights to every model prediction. It holds the fitted models fixed. Seed resampling instead keeps the review slice fixed and retains paired cost and accuracy denominators. The two procedures examine different sources of variability. One duplicated test string remained in the primary analysis. Excluding its extra copy changed the original positive-class F1 by at most 0.069 percentage points.
+
+\clearpage
+\section*{Exploratory length intervention}
+All models used the same 512 training reviews, batch 16, one epoch, and the same balanced 2,048-review test slice. For each architecture, 96, 128 and 256 positions were paired at three seeds. The 96-position runs were repeated for the length cohort. Both fit and evaluation caps changed together. The interrupted ALBERT pair spans the checkpoint recovery. We preserve it in the summary and supply a within-session comparison in the machine-readable sensitivity table.
+
+\begin{center}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model&Cap&Retained (\%)&F1 (\%)&Fit (s)&Fit (J)&Test (s)&Test (J)\\
+\midrule
+\input{sequence_table_rows}
+\end{tabular}
+\end{center}
+F1 shows mean $\pm$ sample SD. Other columns show means over three fits. Retention uses test token counts before and after truncation, including special tokens. The energy columns are composite SoC estimates, and prediction costs are per complete test pass. Each accepted fit had a distinct process and a complete, synchronized measurement.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{../../figures/v2/sequence_quality_cost.pdf}
+\caption{Length effects for the matched exploratory fit and prediction workload. Thin lines connect a seed. Markers and bars give means and sample standard deviations.}
+\end{figure}
+
+\clearpage
+\section*{Dense arithmetic, activation storage and telemetry}
+Let $B$ be batch size, $S$ padded positions, $H$ hidden width, $I$ feed-forward width, $A$ attention heads, $L$ block applications, $G$ distinct blocks, $P$ unique trainable parameters, $E$ epochs and $N$ fit reviews. One forward block uses
+\[
+B(4SH^2 + 2S^2H + 2SHI)\quad\text{leading matrix MACs.}
+\]
+The first term is four projections, the second combines two attention products over all heads, and the third is the feed-forward pair. ALBERT's factorized embedding adds an input projection once. $L$ multiplies the block count while $G$ scales stored block weights. Eager training can preserve $O(BL[AS^2+S(H+I)])$ intermediates across applications. Inference can reuse workspace across blocks. AdamW with weights, gradients and two FP32 moments consumes roughly $16P$ bytes before activations and overhead. The two gradients of a dense matrix multiply lead to a rough threefold forward-and-backward MAC count for such maps. $E\lceil N/B\rceil$ parameter updates also entail $O(P)$ optimizer work each. See the extended written derivation for embedding and width terms.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\linewidth]{../../figures/v2/sequence_theory_memory.pdf}
+\caption{Observed fit and prediction time ratios versus the leading dense MAC ratio. The separate panel reports sampled live tensor peaks with individual seed traces. The finite ratios are platform-conditional.}
+\end{figure}
+
+Chip readings are interval-average watts. Clipping the intervals to synchronized phase boundaries and multiplying by seconds gives joules. The GPU channel lies within the SoC estimate. Recomputing all original overlaps gave full coverage. Shifting the two endpoints by half a target interval gave a largest original composite-energy change of 1.36\%. This is a boundary sensitivity check. It gives no bound on instrument calibration. A short pre-fit device-power baseline and run-order diagnostics document session conditions. Device energy, wall electricity, and lifecycle impact require distinct measurements and interpretations.
+
+See the reproducibility guide, per-seed CSVs, raw attempts, and source archive for the complete definitions and evidence.
+\end{document}

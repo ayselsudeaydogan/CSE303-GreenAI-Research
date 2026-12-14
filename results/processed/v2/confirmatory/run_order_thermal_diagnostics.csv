@@ -1,0 +1,5 @@
+phase,variable,runs,pearson_r_after_within_cell_time_centering
+train,first_gpu_temp_c,45,-0.4247322062264166
+train,order_in_cohort,45,0.7790592415710338
+evaluate,first_gpu_temp_c,45,-0.7561273815173727
+evaluate,order_in_cohort,45,0.7389087078936111

@@ -1,0 +1,28 @@
+# Academic writing checks against the professor’s lecture
+
+The independent academic reviewer read all 22 slides of Dr. Necip Gözüaçık’s CSE303 academic-writing lecture and used its worked conference-paper example. This review applies to the released English course paper. The original project sheet governs grading and the AISCI/IEEE template governs formatting.
+
+|Slide|Expectation|Evidence and decision|
+|---:|---|---|
+|1|Write a CSE303 conference paper|Course context confirmed. Two student authors and affiliation on the title page. The instructor is the lecturer, outside the byline.|
+|2|Link question, method, observations and limits|I asks how much F1 additional cost buys. IV fixes data and compute. V compares paired effects. VI restricts the recommendation to the tested system.|
+|3|One track, three methods, four dimensions, repeated fits|Tables I–IV cover three encoders on binary IMDb. Five fits per primary cell. The additional three-seed study has lower precision and a distinct purpose.|
+|4|Current venue, language, page budget|AISCI 2027, IEEEtran conference, English. Standard six pages inclusive. The course requests author information. A separate anonymous copy would be needed for external review. No conference action.|
+|5|Complete paper structure|Title, authors, abstract, index terms, I–VI, disclosure and numbered references. Scope and future work appear in V–VI.|
+|6|Ask a focused question with a predictive constraint|I and V quantify the F1 premium against fit and pass energy. Precision and recall point in opposite directions. No acceptable F1 loss was set prospectively.|
+|7|Specific title and quantitative abstract|Replaced the rhetorical title with model names, task and four dimensions. Abstract gives 96-position scope, five paired seeds, measured differences and restricted inference. No placeholders.|
+|8|Explain stakes, gap, question and contributions|I distinguishes one-time from recurring costs. It identifies three contributions in prose, covering executed work, phase measurements and volume projections. Section roadmap omitted for space as permitted.|
+|9|Compare prior work and position the study|II contrasts Humir's constant-power assumption, clinical prediction, idle subtraction and Santos et al.'s phase boundaries. Dataset, model, systems and monitoring provenance in IV, references and configs/assets.json.|
+|10|Derive fitting and prediction work and space|III defines widths, heads, depth, unique blocks, batches and optimizer costs. I explains the three architectures. V compares finite growth ratios. Matrix counts exclude scalar and backend costs.|
+|11|Dataset version, inputs, targets, missingness and splits|IV describes the pinned IMDb mirror, two polarity classes, exact exclusions, validation reserve, native tokenizers and padded inputs. See configs/assets.json and the hashed split records.|
+|12|Hold comparison conditions fixed and protect test data|Qualified. Same raw IDs, hardware, optimizer, seeds and scoring. No model-specific search. Test texts were hashed for isolation and labels used to stratify evaluation. Test outcomes did not select core models. Reuse for the extension prevents an independent confirmation claim.|
+|13|Separate units, phase boundaries and scope|III–IV and Tables III–IV report seconds, J and GiB. GPU estimates lie inside chip estimates. Unified memory scopes overlap. 3600 J equals 1 Wh. No emissions inference.|
+|14|Replicate and disclose measurement limits|IV details fresh workers, synchronization, warm prediction, repeated passes, gross energy and polling. V reports sample SD, calibration case and uncertainty. A repeated pass adds no independent fit.|
+|15|Legible measured tables and units|Tables II–IV give measured means and sample SD. Read higher quality and lower resource use as preferable conditional on other metrics. Seconds per 2048-row pass retain the actual measurement unit. The slide’s ms/sample example is illustrative.|
+|16|Show scaling and trade-offs and explain every figure|Fig. 1 varies n, Fig. 2 varies test prefix, Fig. 3 compares J with F1. Axes, model keys and SD bars distinguish the estimands. V discusses each by number. Overlapping driver curves are explained.|
+|17|Interpret surprises and distinguish explanations|V contrasts ALBERT's small footprint with slower prediction, the low-recall seed and differences across power channels. Pretraining and hardware prevent attribution to sharing alone.|
+|18|Answer the question and bound generalization|VI quantifies the F1 premium, identifies the M5 and cap, and proposes independent length, update-budget and meter checks. V supplies sample and thermal limitations.|
+|19|Trace claims, cite tools, disclose assistance|Numbered IEEE citations and source ledger. Removed an unresolved publisher citation. Added measurement tool records and AI disclosure. Both students must verify the writing and course permission. No similarity score or policy clearance claimed.|
+|20|Study the example conference paper|Read Santos et al., ISSC 2024, including abstract, III, Tables III–VI and discussion. Its repeated cross-validation differs from our fixed test slice. Cited directly in II.|
+|21|Use resources for further checks|IEEE structure and template inform layout. The checklist topics guide data, uncertainty and compute reporting. psutil supplies RSS. CodeCarbon is contextual reading, unused in this experiment.|
+|22|Check traceability, units, uncertainty and format before sending|Check results/processed/v2/ against the tables and the package digest list against archive contents. Inspect the rendered six-page PDF and editable source together. Sending remains outside this review.|

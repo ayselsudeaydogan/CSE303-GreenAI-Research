@@ -1,0 +1,4 @@
+path,model,n,seed,status
+results/raw/sequence_pilot_256/bert-n128-seed901-attempt1,bert,128,901,complete
+results/raw/sequence_pilot_256/distilbert-n128-seed901-attempt1,distilbert,128,901,complete
+results/raw/sequence_pilot_256/albert-n128-seed901-attempt1,albert,128,901,complete

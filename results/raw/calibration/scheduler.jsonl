@@ -1,0 +1,6 @@
+{"event": "start", "time": "2026-12-12T18:56:12.701358+03:00", "model": "bert", "size": 256, "seed": 901, "output": "results/raw/calibration/bert-n256-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:56:38.346469+03:00", "model": "bert", "size": 256, "seed": 901, "output": "results/raw/calibration/bert-n256-seed901-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:56:38.347260+03:00", "model": "albert", "size": 256, "seed": 901, "output": "results/raw/calibration/albert-n256-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:57:04.169005+03:00", "model": "albert", "size": 256, "seed": 901, "output": "results/raw/calibration/albert-n256-seed901-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T18:57:04.169554+03:00", "model": "distilbert", "size": 256, "seed": 901, "output": "results/raw/calibration/distilbert-n256-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T18:57:25.241250+03:00", "model": "distilbert", "size": 256, "seed": 901, "output": "results/raw/calibration/distilbert-n256-seed901-attempt1", "returncode": 0}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<project>/src/benchmark.py", line 296, in main
+    run(args, cfg, args.output)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/src/benchmark.py", line 187, in run
+    raise RuntimeError('MPS unavailable on this worker')
+RuntimeError: MPS unavailable on this worker

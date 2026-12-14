@@ -1,0 +1,184 @@
+{
+  "block_seed": 124303,
+  "per_model_orders": {
+    "bert": [
+      96,
+      128,
+      256
+    ],
+    "distilbert": [
+      96,
+      256,
+      128
+    ],
+    "albert": [
+      256,
+      96,
+      128
+    ]
+  },
+  "cells": [
+    {
+      "model": "distilbert",
+      "seed": 11,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 11,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 11,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 11,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 11,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 11,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 11,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 11,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 11,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 37,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 37,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 37,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 37,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 37,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 37,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 37,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 37,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 37,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 71,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 71,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "distilbert",
+      "seed": 71,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 71,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 71,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "albert",
+      "seed": 71,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 71,
+      "length": 256,
+      "config": "configs/sequence_256_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 71,
+      "length": 96,
+      "config": "configs/sequence_96_ac.json"
+    },
+    {
+      "model": "bert",
+      "seed": 71,
+      "length": 128,
+      "config": "configs/sequence_128_ac.json"
+    }
+  ]
+}

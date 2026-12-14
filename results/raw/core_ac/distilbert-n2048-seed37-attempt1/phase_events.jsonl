@@ -1,0 +1,10 @@
+{"event": "starting", "phase": "train", "t": 51010.011916}
+{"event": "bounds", "phase": "train", "start": 51010.01237525, "end": 51049.230244958}
+{"event": "starting", "phase": "evaluate", "t": 51049.732228083}
+{"event": "bounds", "phase": "evaluate", "start": 51049.732422791, "end": 51061.277171416}
+{"event": "starting", "phase": "inference_256", "t": 51061.473424833}
+{"event": "bounds", "phase": "inference_256", "start": 51061.473701166, "end": 51071.663634416}
+{"event": "starting", "phase": "inference_512", "t": 51071.85355625}
+{"event": "bounds", "phase": "inference_512", "start": 51071.854011791, "end": 51083.522082916}
+{"event": "starting", "phase": "inference_1024", "t": 51083.737390666}
+{"event": "bounds", "phase": "inference_1024", "start": 51083.737739208, "end": 51095.237984625}

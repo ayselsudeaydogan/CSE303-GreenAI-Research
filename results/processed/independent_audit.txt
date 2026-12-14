@@ -1,0 +1,50 @@
+failed attempts 0 Counter()
+albert-n1024-seed11-attempt1 11685122 steps 64 test 2048 single class False
+albert-n1024-seed23-attempt1 11685122 steps 64 test 2048 single class False
+albert-n1024-seed37-attempt1 11685122 steps 64 test 2048 single class False
+albert-n1024-seed53-attempt1 11685122 steps 64 test 2048 single class False
+albert-n1024-seed71-attempt1 11685122 steps 64 test 2048 single class False
+albert-n2048-seed11-attempt1 11685122 steps 128 test 2048 single class False
+albert-n2048-seed23-attempt1 11685122 steps 128 test 2048 single class False
+albert-n2048-seed37-attempt1 11685122 steps 128 test 2048 single class False
+albert-n2048-seed53-attempt1 11685122 steps 128 test 2048 single class False
+albert-n2048-seed71-attempt1 11685122 steps 128 test 2048 single class False
+albert-n512-seed11-attempt1 11685122 steps 32 test 2048 single class False
+albert-n512-seed23-attempt1 11685122 steps 32 test 2048 single class False
+albert-n512-seed37-attempt1 11685122 steps 32 test 2048 single class False
+albert-n512-seed53-attempt1 11685122 steps 32 test 2048 single class False
+albert-n512-seed71-attempt1 11685122 steps 32 test 2048 single class False
+bert-n1024-seed11-attempt1 109483778 steps 64 test 2048 single class False
+bert-n1024-seed23-attempt1 109483778 steps 64 test 2048 single class False
+bert-n1024-seed37-attempt1 109483778 steps 64 test 2048 single class False
+bert-n1024-seed53-attempt1 109483778 steps 64 test 2048 single class False
+bert-n1024-seed71-attempt1 109483778 steps 64 test 2048 single class False
+bert-n2048-seed11-attempt1 109483778 steps 128 test 2048 single class False
+bert-n2048-seed23-attempt1 109483778 steps 128 test 2048 single class False
+bert-n2048-seed37-attempt1 109483778 steps 128 test 2048 single class False
+bert-n2048-seed53-attempt1 109483778 steps 128 test 2048 single class False
+bert-n2048-seed71-attempt1 109483778 steps 128 test 2048 single class False
+bert-n512-seed11-attempt1 109483778 steps 32 test 2048 single class False
+bert-n512-seed23-attempt1 109483778 steps 32 test 2048 single class False
+bert-n512-seed37-attempt1 109483778 steps 32 test 2048 single class False
+bert-n512-seed53-attempt1 109483778 steps 32 test 2048 single class False
+bert-n512-seed71-attempt1 109483778 steps 32 test 2048 single class False
+distilbert-n1024-seed11-attempt1 66955010 steps 64 test 2048 single class False
+distilbert-n1024-seed23-attempt1 66955010 steps 64 test 2048 single class False
+distilbert-n1024-seed37-attempt1 66955010 steps 64 test 2048 single class False
+distilbert-n1024-seed53-attempt1 66955010 steps 64 test 2048 single class False
+distilbert-n1024-seed71-attempt1 66955010 steps 64 test 2048 single class False
+distilbert-n2048-seed11-attempt1 66955010 steps 128 test 2048 single class False
+distilbert-n2048-seed23-attempt1 66955010 steps 128 test 2048 single class False
+distilbert-n2048-seed37-attempt1 66955010 steps 128 test 2048 single class False
+distilbert-n2048-seed53-attempt1 66955010 steps 128 test 2048 single class False
+distilbert-n2048-seed71-attempt1 66955010 steps 128 test 2048 single class False
+distilbert-n512-seed11-attempt1 66955010 steps 32 test 2048 single class False
+distilbert-n512-seed23-attempt1 66955010 steps 32 test 2048 single class False
+distilbert-n512-seed37-attempt1 66955010 steps 32 test 2048 single class False
+distilbert-n512-seed53-attempt1 66955010 steps 32 test 2048 single class False
+distilbert-n512-seed71-attempt1 66955010 steps 32 test 2048 single class False
+distinct training memberships by size {512: 1, 1024: 1, 2048: 1}
+integrated chip and GPU windows 135 minimum coverage 1.0 maximum distinct-text F1 change 0.0006856626383987541
+battery estimates present {}
+verified predictions, paired splits, loss and memory traces 45 of 45

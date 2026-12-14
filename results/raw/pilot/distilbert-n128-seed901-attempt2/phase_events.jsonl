@@ -1,0 +1,8 @@
+{"event": "start", "phase": "train", "t": 48483.821192416}
+{"event": "end", "phase": "train", "t": 48485.752474166}
+{"event": "start", "phase": "evaluate", "t": 48486.197909833}
+{"event": "end", "phase": "evaluate", "t": 48487.160043541}
+{"event": "start", "phase": "inference_128", "t": 48487.237703375}
+{"event": "end", "phase": "inference_128", "t": 48493.464063916}
+{"event": "start", "phase": "inference_256", "t": 48493.597291541}
+{"event": "end", "phase": "inference_256", "t": 48500.336689708}

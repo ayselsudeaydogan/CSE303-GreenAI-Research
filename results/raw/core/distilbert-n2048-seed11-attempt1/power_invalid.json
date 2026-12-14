@@ -1,0 +1,71 @@
+{
+  "expected_supply": "battery",
+  "invalid_samples": 174,
+  "examples": [
+    {
+      "t": 49052.2734831035,
+      "query_s": 0.00023912500182632357,
+      "Voltage": 11440,
+      "InstantAmperage": -2185,
+      "ExternalConnected": true,
+      "IsCharging": false,
+      "CurrentCapacity": 56,
+      "rss_bytes": 1078755328,
+      "swap_used_bytes": 403636224,
+      "mps_tensor_bytes": 268457472,
+      "mps_driver_bytes": 1082867712
+    },
+    {
+      "t": 49052.5260283955,
+      "query_s": 0.000228208999033086,
+      "Voltage": 11440,
+      "InstantAmperage": -2185,
+      "ExternalConnected": true,
+      "IsCharging": false,
+      "CurrentCapacity": 56,
+      "rss_bytes": 1078755328,
+      "swap_used_bytes": 403636224,
+      "mps_tensor_bytes": 268457472,
+      "mps_driver_bytes": 1082867712
+    },
+    {
+      "t": 49052.781392083,
+      "query_s": 0.0001984999980777502,
+      "Voltage": 11440,
+      "InstantAmperage": -2185,
+      "ExternalConnected": true,
+      "IsCharging": false,
+      "CurrentCapacity": 56,
+      "rss_bytes": 1078755328,
+      "swap_used_bytes": 403636224,
+      "mps_tensor_bytes": 268457472,
+      "mps_driver_bytes": 1082867712
+    },
+    {
+      "t": 49053.0367053745,
+      "query_s": 0.00020141700224485248,
+      "Voltage": 11440,
+      "InstantAmperage": -2185,
+      "ExternalConnected": true,
+      "IsCharging": false,
+      "CurrentCapacity": 56,
+      "rss_bytes": 1078755328,
+      "swap_used_bytes": 403636224,
+      "mps_tensor_bytes": 268457472,
+      "mps_driver_bytes": 1082867712
+    },
+    {
+      "t": 49053.2920371035,
+      "query_s": 0.0002083750005112961,
+      "Voltage": 11440,
+      "InstantAmperage": -2185,
+      "ExternalConnected": true,
+      "IsCharging": false,
+      "CurrentCapacity": 56,
+      "rss_bytes": 1078755328,
+      "swap_used_bytes": 403636224,
+      "mps_tensor_bytes": 268457472,
+      "mps_driver_bytes": 1082867712
+    }
+  ]
+}

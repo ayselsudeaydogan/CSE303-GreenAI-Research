@@ -1,0 +1,7 @@
+{
+  "same_ordered_validation_rows": true,
+  "same_predicted_labels": true,
+  "maximum_absolute_logit_difference": 1.4841556549072266e-05,
+  "battery_calibration": "results/raw/calibration/bert-n256-seed901-attempt1",
+  "external_calibration": "results/raw/calibration_ac/bert-n256-seed901-attempt1"
+}

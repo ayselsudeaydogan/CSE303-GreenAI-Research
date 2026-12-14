@@ -1,0 +1,42 @@
+{
+  "collected": "2026-12-12T18:57:38.484695+03:00",
+  "hardware": [
+    "Model Name: MacBook Air",
+    "Model Identifier: Mac17,3",
+    "Chip: Apple M5",
+    "Total Number of Cores: 10 (4 Super and 6 Efficiency)",
+    "Memory: 16 GB",
+    "Chipset Model: Apple M5",
+    "Total Number of Cores: 8"
+  ],
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "architecture": "arm64",
+  "bytes_workspace_disk_free": 318913544192,
+  "python": "3.13.18",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "psutil": "7.2.2",
+    "matplotlib": "3.11.2",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.3"
+  },
+  "mps_build": true,
+  "mps_available": true,
+  "mps_fallback_env": null,
+  "macmon": "macmon 0.12.2",
+  "battery_iokit": {
+    "t": 48674.787313083,
+    "query_s": 0.0001975839986698702,
+    "Voltage": 11517,
+    "InstantAmperage": -2814,
+    "ExternalConnected": false,
+    "IsCharging": false,
+    "CurrentCapacity": 62
+  },
+  "powermetrics_access": "requires superuser, non-interactive sudo requires a password",
+  "mps_recommended_max_bytes": 12713115648
+}

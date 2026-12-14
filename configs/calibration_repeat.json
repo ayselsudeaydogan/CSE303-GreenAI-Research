@@ -1,0 +1,33 @@
+{
+  "name": "calibration_repeat",
+  "models": [
+    "bert"
+  ],
+  "sizes": [
+    256
+  ],
+  "seeds": [
+    901
+  ],
+  "split_seed": 303,
+  "heldout_size": 256,
+  "device": "mps",
+  "max_length": 96,
+  "train_batch": 16,
+  "eval_batch": 16,
+  "epochs": 1,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "cpu_threads": 4,
+  "eval_partition": "pilot_validation",
+  "inference_sizes": [],
+  "min_inference_seconds": 10,
+  "battery_interval_seconds": 0.25,
+  "warmup_batches": 2,
+  "membership_seed": 304,
+  "eval_count": 256,
+  "idle_seconds": 3,
+  "soc_interval_seconds": 0.25,
+  "soc_executable": ".cache/macmon/macmon",
+  "grad_norm_cap": 1.0
+}

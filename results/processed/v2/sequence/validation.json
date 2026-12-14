@@ -1,0 +1,9 @@
+{
+  "expected": 27,
+  "validated": 27,
+  "phase_count": 54,
+  "missing": [],
+  "all_cohorts_external_and_covered": true,
+  "matched_historical_96_anchors": 9,
+  "one_class_fits": 0
+}

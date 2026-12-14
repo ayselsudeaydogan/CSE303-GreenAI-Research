@@ -1,0 +1,226 @@
+{
+  "config": {
+    "name": "pilot",
+    "models": [
+      "bert",
+      "distilbert",
+      "albert"
+    ],
+    "sizes": [
+      32,
+      128
+    ],
+    "seeds": [
+      901
+    ],
+    "split_seed": 303,
+    "heldout_size": 256,
+    "device": "mps",
+    "max_length": 96,
+    "train_batch": 16,
+    "eval_batch": 16,
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "cpu_threads": 4,
+    "eval_partition": "pilot_validation",
+    "inference_sizes": [
+      128,
+      256
+    ],
+    "min_inference_seconds": 6,
+    "battery_interval_seconds": 0.25,
+    "warmup_batches": 2
+  },
+  "model": "distilbert",
+  "size": 128,
+  "seed": 901,
+  "device": "mps",
+  "parameters": 66955010,
+  "trainable_parameters": 66955010,
+  "model_config": {
+    "vocab_size": 30522,
+    "max_position_embeddings": 512,
+    "sinusoidal_pos_embds": false,
+    "n_layers": 6,
+    "n_heads": 12,
+    "dim": 768,
+    "hidden_dim": 3072,
+    "dropout": 0.1,
+    "attention_dropout": 0.1,
+    "activation": "gelu",
+    "initializer_range": 0.02,
+    "qa_dropout": 0.1,
+    "seq_classif_dropout": 0.2,
+    "return_dict": true,
+    "output_hidden_states": false,
+    "torchscript": false,
+    "dtype": "float32",
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "architectures": [
+      "DistilBertForMaskedLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "task_specific_params": null,
+    "problem_type": null,
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": null,
+    "pad_token_id": 0,
+    "eos_token_id": null,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "_name_or_path": ".cache/assets/distilbert",
+    "transformers_version": "4.57.6",
+    "model_type": "distilbert",
+    "tie_weights_": true,
+    "tf_legacy_loss": false,
+    "use_bfloat16": false,
+    "output_attentions": false
+  },
+  "checkpoint_loading": {
+    "missing_keys": [
+      "classifier.bias",
+      "classifier.weight",
+      "pre_classifier.bias",
+      "pre_classifier.weight"
+    ],
+    "unexpected_keys": [
+      "vocab_layer_norm.bias",
+      "vocab_layer_norm.weight",
+      "vocab_projector.bias",
+      "vocab_transform.bias",
+      "vocab_transform.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "pid": 13781,
+  "started_unix": 1797090862.0465589,
+  "phases": {
+    "train": {
+      "seconds": 1.9312817500031088,
+      "start": 48483.821192416,
+      "end": 48485.752474166,
+      "peak_sampled_rss_bytes": 756187136,
+      "peak_sampled_mps_tensor_bytes": 1074347264,
+      "peak_sampled_mps_driver_bytes": 2177286144,
+      "process_lifetime_peak_rss_bytes": 756203520,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "insufficient phase duration or samples"
+      },
+      "examples": 128,
+      "nonpadding_tokens": 12218,
+      "padded_tokens": 12288,
+      "steps": 8
+    },
+    "evaluate": {
+      "seconds": 0.9621337080025114,
+      "start": 48486.197909833,
+      "end": 48487.160043541,
+      "peak_sampled_rss_bytes": 816267264,
+      "peak_sampled_mps_tensor_bytes": 268472832,
+      "peak_sampled_mps_driver_bytes": 1089159168,
+      "process_lifetime_peak_rss_bytes": 816283648,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "insufficient phase duration or samples"
+      },
+      "examples": 256,
+      "repeats_in_window": 1,
+      "nonpadding_tokens": 24043,
+      "padded_tokens": 24576
+    },
+    "inference_128": {
+      "seconds": 6.2263605409971206,
+      "start": 48487.237703375,
+      "end": 48493.464063916,
+      "peak_sampled_rss_bytes": 816316416,
+      "peak_sampled_mps_tensor_bytes": 268473856,
+      "peak_sampled_mps_driver_bytes": 1089159168,
+      "process_lifetime_peak_rss_bytes": 816332800,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 1664,
+      "repeats_in_window": 13,
+      "nonpadding_tokens": 156689,
+      "padded_tokens": 159744
+    },
+    "inference_256": {
+      "seconds": 6.73939816699567,
+      "start": 48493.597291541,
+      "end": 48500.336689708,
+      "peak_sampled_rss_bytes": 816316416,
+      "peak_sampled_mps_tensor_bytes": 268474880,
+      "peak_sampled_mps_driver_bytes": 1082867712,
+      "process_lifetime_peak_rss_bytes": 816332800,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 1792,
+      "repeats_in_window": 7,
+      "nonpadding_tokens": 168301,
+      "padded_tokens": 172032
+    }
+  },
+  "training_completed": true,
+  "status": "complete",
+  "pre_train_idle_battery": {
+    "estimate_j": null,
+    "reason": "power samples did not update"
+  },
+  "metrics": {
+    "accuracy": 0.5546875,
+    "precision": 0.8181818181818182,
+    "recall": 0.140625,
+    "f1": 0.24,
+    "tn": 124,
+    "fp": 4,
+    "fn": 110,
+    "tp": 18
+  }
+}

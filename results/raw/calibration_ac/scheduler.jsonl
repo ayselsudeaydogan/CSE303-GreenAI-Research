@@ -1,0 +1,2 @@
+{"event": "start", "time": "2026-12-12T19:05:29.653943+03:00", "model": "bert", "size": 256, "seed": 901, "output": "results/raw/calibration_ac/bert-n256-seed901-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:05:55.531795+03:00", "model": "bert", "size": 256, "seed": 901, "output": "results/raw/calibration_ac/bert-n256-seed901-attempt1", "returncode": 0}

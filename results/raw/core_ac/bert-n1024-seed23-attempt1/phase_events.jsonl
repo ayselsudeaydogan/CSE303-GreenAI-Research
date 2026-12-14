@@ -1,0 +1,4 @@
+{"event": "starting", "phase": "train", "t": 50410.603944208}
+{"event": "bounds", "phase": "train", "start": 50410.604304458, "end": 50446.316021625}
+{"event": "starting", "phase": "evaluate", "t": 50446.993028625}
+{"event": "bounds", "phase": "evaluate", "start": 50446.993237541, "end": 50468.796569}

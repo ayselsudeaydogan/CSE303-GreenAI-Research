@@ -1,0 +1,21 @@
+{
+  "name": "pilot",
+  "models": ["bert", "distilbert", "albert"],
+  "sizes": [32, 128],
+  "seeds": [901],
+  "split_seed": 303,
+  "heldout_size": 256,
+  "device": "mps",
+  "max_length": 96,
+  "train_batch": 16,
+  "eval_batch": 16,
+  "epochs": 1,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "cpu_threads": 4,
+  "eval_partition": "pilot_validation",
+  "inference_sizes": [128, 256],
+  "min_inference_seconds": 6,
+  "battery_interval_seconds": 0.25,
+  "warmup_batches": 2
+}

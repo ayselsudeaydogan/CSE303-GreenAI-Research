@@ -1,0 +1,231 @@
+{
+  "config": {
+    "name": "pilot",
+    "models": [
+      "bert",
+      "distilbert",
+      "albert"
+    ],
+    "sizes": [
+      32,
+      128
+    ],
+    "seeds": [
+      901
+    ],
+    "split_seed": 303,
+    "heldout_size": 256,
+    "device": "mps",
+    "max_length": 96,
+    "train_batch": 16,
+    "eval_batch": 16,
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "cpu_threads": 4,
+    "eval_partition": "pilot_validation",
+    "inference_sizes": [
+      128,
+      256
+    ],
+    "min_inference_seconds": 6,
+    "battery_interval_seconds": 0.25,
+    "warmup_batches": 2
+  },
+  "model": "bert",
+  "size": 128,
+  "seed": 901,
+  "device": "mps",
+  "parameters": 109483778,
+  "trainable_parameters": 109483778,
+  "model_config": {
+    "return_dict": true,
+    "output_hidden_states": false,
+    "torchscript": false,
+    "dtype": "float32",
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "architectures": [
+      "BertForMaskedLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "task_specific_params": null,
+    "problem_type": null,
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": null,
+    "pad_token_id": 0,
+    "eos_token_id": null,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "_name_or_path": ".cache/assets/bert",
+    "transformers_version": "4.57.6",
+    "gradient_checkpointing": false,
+    "model_type": "bert",
+    "tf_legacy_loss": false,
+    "use_bfloat16": false,
+    "vocab_size": 30522,
+    "hidden_size": 768,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 12,
+    "hidden_act": "gelu",
+    "intermediate_size": 3072,
+    "hidden_dropout_prob": 0.1,
+    "attention_probs_dropout_prob": 0.1,
+    "max_position_embeddings": 512,
+    "type_vocab_size": 2,
+    "initializer_range": 0.02,
+    "layer_norm_eps": 1e-12,
+    "position_embedding_type": "absolute",
+    "use_cache": true,
+    "classifier_dropout": null,
+    "output_attentions": false
+  },
+  "checkpoint_loading": {
+    "missing_keys": [
+      "classifier.bias",
+      "classifier.weight"
+    ],
+    "unexpected_keys": [
+      "cls.predictions.bias",
+      "cls.predictions.transform.LayerNorm.bias",
+      "cls.predictions.transform.LayerNorm.weight",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "pid": 13461,
+  "started_unix": 1797090770.477843,
+  "phases": {
+    "train": {
+      "seconds": 5.810709208002663,
+      "start": 48392.25334025,
+      "end": 48398.064049458,
+      "peak_sampled_rss_bytes": 648445952,
+      "peak_sampled_mps_tensor_bytes": 1754692864,
+      "peak_sampled_mps_driver_bytes": 3251011584,
+      "process_lifetime_peak_rss_bytes": 650706944,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 128,
+      "nonpadding_tokens": 12218,
+      "padded_tokens": 12288,
+      "steps": 8
+    },
+    "evaluate": {
+      "seconds": 2.022641458999715,
+      "start": 48398.654470916,
+      "end": 48400.677112375,
+      "peak_sampled_rss_bytes": 728809472,
+      "peak_sampled_mps_tensor_bytes": 438604800,
+      "peak_sampled_mps_driver_bytes": 1089159168,
+      "process_lifetime_peak_rss_bytes": 728825856,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "insufficient phase duration or samples"
+      },
+      "examples": 256,
+      "repeats_in_window": 1,
+      "nonpadding_tokens": 24043,
+      "padded_tokens": 24576
+    },
+    "inference_128": {
+      "seconds": 6.693758791996515,
+      "start": 48400.754234291,
+      "end": 48407.447993083,
+      "peak_sampled_rss_bytes": 728924160,
+      "peak_sampled_mps_tensor_bytes": 438605312,
+      "peak_sampled_mps_driver_bytes": 1089159168,
+      "process_lifetime_peak_rss_bytes": 728940544,
+      "battery_discharge": {
+        "estimate_j": 225.71445065655467,
+        "average_w": 33.720135079625706,
+        "samples": 28,
+        "distinct_power_samples": 2,
+        "max_sample_gap_s": 0.2554541879944736
+      },
+      "examples": 896,
+      "repeats_in_window": 7,
+      "nonpadding_tokens": 84371,
+      "padded_tokens": 86016
+    },
+    "inference_256": {
+      "seconds": 7.487495708002825,
+      "start": 48407.634687458,
+      "end": 48415.122183166,
+      "peak_sampled_rss_bytes": 728891392,
+      "peak_sampled_mps_tensor_bytes": 485783296,
+      "peak_sampled_mps_driver_bytes": 1082867712,
+      "process_lifetime_peak_rss_bytes": 728940544,
+      "battery_discharge": {
+        "estimate_j": null,
+        "reason": "power samples did not update"
+      },
+      "examples": 1024,
+      "repeats_in_window": 4,
+      "nonpadding_tokens": 96172,
+      "padded_tokens": 98304
+    }
+  },
+  "training_completed": true,
+  "status": "complete",
+  "pre_train_idle_battery": {
+    "estimate_j": null,
+    "reason": "power samples did not update"
+  },
+  "metrics": {
+    "accuracy": 0.52734375,
+    "precision": 0.5151515151515151,
+    "recall": 0.9296875,
+    "f1": 0.6629526462395543,
+    "tn": 16,
+    "fp": 112,
+    "fn": 9,
+    "tp": 119
+  }
+}

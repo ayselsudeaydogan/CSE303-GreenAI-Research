@@ -1,0 +1,30 @@
+{
+  "config_sha256": "42d75ca7839c5d4dc72650b933cabeb83821754a205065e6945ea20dd9ab1d7c",
+  "checkpoint": {
+    "repo": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "files": [
+      "README.md",
+      "config.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt",
+      "model.safetensors"
+    ]
+  },
+  "dataset": {
+    "repo": "stanfordnlp/imdb",
+    "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+    "files": [
+      "README.md",
+      "plain_text/train-00000-of-00001.parquet",
+      "plain_text/test-00000-of-00001.parquet"
+    ]
+  },
+  "python_torch": "2.15.0",
+  "code_sha256": {
+    "src/benchmark.py": "1b05df0d70af45d65a09d5e18bcb2eadf7387658e08a49793667233793a84eaa",
+    "src/energy.py": "e2165042ff73f3035d6935809c20a51beeb98048ae8b97099c1b6b2ada6a66fa",
+    "src/splits.py": "f6dbad07931046a2d3467cd27f17fe98323ff0826b5ad51c5fabc9b936821401"
+  }
+}

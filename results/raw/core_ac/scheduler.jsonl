@@ -1,0 +1,90 @@
+{"event": "start", "time": "2026-12-12T19:05:55.660111+03:00", "model": "bert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/bert-n2048-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:08:00.110077+03:00", "model": "bert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/bert-n2048-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:08:00.111023+03:00", "model": "albert", "size": 512, "seed": 11, "output": "results/raw/core_ac/albert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:08:47.877114+03:00", "model": "albert", "size": 512, "seed": 11, "output": "results/raw/core_ac/albert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:08:47.877888+03:00", "model": "bert", "size": 512, "seed": 11, "output": "results/raw/core_ac/bert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:09:30.582131+03:00", "model": "bert", "size": 512, "seed": 11, "output": "results/raw/core_ac/bert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:09:30.582983+03:00", "model": "bert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/bert-n1024-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:10:28.683320+03:00", "model": "bert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/bert-n1024-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:10:28.684159+03:00", "model": "distilbert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/distilbert-n2048-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:12:06.082177+03:00", "model": "distilbert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/distilbert-n2048-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:12:06.082929+03:00", "model": "distilbert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/distilbert-n1024-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:12:46.283933+03:00", "model": "distilbert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/distilbert-n1024-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:12:46.284746+03:00", "model": "distilbert", "size": 512, "seed": 11, "output": "results/raw/core_ac/distilbert-n512-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:13:14.885919+03:00", "model": "distilbert", "size": 512, "seed": 11, "output": "results/raw/core_ac/distilbert-n512-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:13:14.886631+03:00", "model": "albert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/albert-n2048-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:15:41.421066+03:00", "model": "albert", "size": 2048, "seed": 11, "output": "results/raw/core_ac/albert-n2048-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:15:41.422117+03:00", "model": "albert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/albert-n1024-seed11-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:16:51.402848+03:00", "model": "albert", "size": 1024, "seed": 11, "output": "results/raw/core_ac/albert-n1024-seed11-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:16:51.403585+03:00", "model": "albert", "size": 512, "seed": 23, "output": "results/raw/core_ac/albert-n512-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:17:44.339065+03:00", "model": "albert", "size": 512, "seed": 23, "output": "results/raw/core_ac/albert-n512-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:17:44.340077+03:00", "model": "distilbert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/distilbert-n2048-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:19:12.613914+03:00", "model": "distilbert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/distilbert-n2048-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:19:12.614687+03:00", "model": "albert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/albert-n1024-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:20:21.864672+03:00", "model": "albert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/albert-n1024-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:20:21.865425+03:00", "model": "distilbert", "size": 512, "seed": 23, "output": "results/raw/core_ac/distilbert-n512-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:20:48.628571+03:00", "model": "distilbert", "size": 512, "seed": 23, "output": "results/raw/core_ac/distilbert-n512-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:20:48.629319+03:00", "model": "bert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/bert-n2048-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:23:05.657388+03:00", "model": "bert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/bert-n2048-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:23:05.658328+03:00", "model": "albert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/albert-n2048-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:25:38.828862+03:00", "model": "albert", "size": 2048, "seed": 23, "output": "results/raw/core_ac/albert-n2048-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:25:38.829585+03:00", "model": "bert", "size": 512, "seed": 23, "output": "results/raw/core_ac/bert-n512-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:26:26.782448+03:00", "model": "bert", "size": 512, "seed": 23, "output": "results/raw/core_ac/bert-n512-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:26:26.783243+03:00", "model": "bert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/bert-n1024-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:27:33.125669+03:00", "model": "bert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/bert-n1024-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:27:33.126525+03:00", "model": "distilbert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/distilbert-n1024-seed23-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:28:10.451311+03:00", "model": "distilbert", "size": 1024, "seed": 23, "output": "results/raw/core_ac/distilbert-n1024-seed23-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:28:10.452208+03:00", "model": "distilbert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/distilbert-n1024-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:28:48.283665+03:00", "model": "distilbert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/distilbert-n1024-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:28:48.284509+03:00", "model": "albert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/albert-n2048-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:31:24.626052+03:00", "model": "albert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/albert-n2048-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:31:24.626926+03:00", "model": "albert", "size": 512, "seed": 37, "output": "results/raw/core_ac/albert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:32:18.749135+03:00", "model": "albert", "size": 512, "seed": 37, "output": "results/raw/core_ac/albert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:32:18.749916+03:00", "model": "albert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/albert-n1024-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:33:35.056517+03:00", "model": "albert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/albert-n1024-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:33:35.057330+03:00", "model": "distilbert", "size": 512, "seed": 37, "output": "results/raw/core_ac/distilbert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:34:04.402302+03:00", "model": "distilbert", "size": 512, "seed": 37, "output": "results/raw/core_ac/distilbert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:34:04.403150+03:00", "model": "bert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/bert-n2048-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:36:25.662353+03:00", "model": "bert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/bert-n2048-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:36:25.663347+03:00", "model": "distilbert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/distilbert-n2048-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:37:59.516346+03:00", "model": "distilbert", "size": 2048, "seed": 37, "output": "results/raw/core_ac/distilbert-n2048-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:37:59.517063+03:00", "model": "bert", "size": 512, "seed": 37, "output": "results/raw/core_ac/bert-n512-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:38:47.691277+03:00", "model": "bert", "size": 512, "seed": 37, "output": "results/raw/core_ac/bert-n512-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:38:47.692145+03:00", "model": "bert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/bert-n1024-seed37-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:39:56.167071+03:00", "model": "bert", "size": 1024, "seed": 37, "output": "results/raw/core_ac/bert-n1024-seed37-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:39:56.167955+03:00", "model": "bert", "size": 512, "seed": 53, "output": "results/raw/core_ac/bert-n512-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:40:45.963267+03:00", "model": "bert", "size": 512, "seed": 53, "output": "results/raw/core_ac/bert-n512-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:40:45.964077+03:00", "model": "bert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/bert-n1024-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:41:54.997716+03:00", "model": "bert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/bert-n1024-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:41:54.998539+03:00", "model": "albert", "size": 512, "seed": 53, "output": "results/raw/core_ac/albert-n512-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:42:50.133757+03:00", "model": "albert", "size": 512, "seed": 53, "output": "results/raw/core_ac/albert-n512-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:42:50.134616+03:00", "model": "bert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/bert-n2048-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:45:14.650902+03:00", "model": "bert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/bert-n2048-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:45:14.651714+03:00", "model": "albert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/albert-n2048-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:47:50.109294+03:00", "model": "albert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/albert-n2048-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:47:50.110092+03:00", "model": "distilbert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/distilbert-n2048-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:49:23.356650+03:00", "model": "distilbert", "size": 2048, "seed": 53, "output": "results/raw/core_ac/distilbert-n2048-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:49:23.357511+03:00", "model": "distilbert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/distilbert-n1024-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:50:02.259468+03:00", "model": "distilbert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/distilbert-n1024-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:50:02.260252+03:00", "model": "albert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/albert-n1024-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:51:17.020633+03:00", "model": "albert", "size": 1024, "seed": 53, "output": "results/raw/core_ac/albert-n1024-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:51:17.021590+03:00", "model": "distilbert", "size": 512, "seed": 53, "output": "results/raw/core_ac/distilbert-n512-seed53-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:51:46.319578+03:00", "model": "distilbert", "size": 512, "seed": 53, "output": "results/raw/core_ac/distilbert-n512-seed53-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:51:46.320343+03:00", "model": "distilbert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/distilbert-n1024-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:52:26.971163+03:00", "model": "distilbert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/distilbert-n1024-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:52:26.971955+03:00", "model": "distilbert", "size": 512, "seed": 71, "output": "results/raw/core_ac/distilbert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:52:55.877180+03:00", "model": "distilbert", "size": 512, "seed": 71, "output": "results/raw/core_ac/distilbert-n512-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:52:55.878007+03:00", "model": "albert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/albert-n1024-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:54:10.936569+03:00", "model": "albert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/albert-n1024-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:54:10.937378+03:00", "model": "albert", "size": 512, "seed": 71, "output": "results/raw/core_ac/albert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:55:06.090049+03:00", "model": "albert", "size": 512, "seed": 71, "output": "results/raw/core_ac/albert-n512-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:55:06.090850+03:00", "model": "albert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/albert-n2048-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:57:42.136308+03:00", "model": "albert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/albert-n2048-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:57:42.137159+03:00", "model": "bert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/bert-n1024-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T19:58:52.701511+03:00", "model": "bert", "size": 1024, "seed": 71, "output": "results/raw/core_ac/bert-n1024-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T19:58:52.702394+03:00", "model": "bert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/bert-n2048-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:01:20.030990+03:00", "model": "bert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/bert-n2048-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T20:01:20.031771+03:00", "model": "bert", "size": 512, "seed": 71, "output": "results/raw/core_ac/bert-n512-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:02:11.875705+03:00", "model": "bert", "size": 512, "seed": 71, "output": "results/raw/core_ac/bert-n512-seed71-attempt1", "returncode": 0}
+{"event": "start", "time": "2026-12-12T20:02:11.876523+03:00", "model": "distilbert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/distilbert-n2048-seed71-attempt1"}
+{"event": "finish", "time": "2026-12-12T20:03:51.150155+03:00", "model": "distilbert", "size": 2048, "seed": 71, "output": "results/raw/core_ac/distilbert-n2048-seed71-attempt1", "returncode": 0}

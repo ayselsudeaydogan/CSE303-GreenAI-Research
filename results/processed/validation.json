@@ -1,0 +1,21 @@
+{
+  "expected_runs": 45,
+  "validated_runs": 45,
+  "missing": [],
+  "attempts": 45,
+  "failed_attempts": 0,
+  "collapsed_runs": 0,
+  "phase_count": 135,
+  "missing_soc_energy_phases": 0,
+  "invalid_power_attempts": 0,
+  "battery_only_phases": 0,
+  "external_power_phases": 135,
+  "mixed_or_unknown_supply_phases": 0,
+  "distinct_test_text_count": 2047,
+  "worker_code_sha256": {
+    "src/benchmark.py": "1b05df0d70af45d65a09d5e18bcb2eadf7387658e08a49793667233793a84eaa",
+    "src/energy.py": "e2165042ff73f3035d6935809c20a51beeb98048ae8b97099c1b6b2ada6a66fa",
+    "src/splits.py": "f6dbad07931046a2d3467cd27f17fe98323ff0826b5ad51c5fabc9b936821401"
+  },
+  "config_sha256": "dabae95c8cd9a58339e54f167827b0cfbab4f923c1d19d7701b1a4e8e8775912"
+}
