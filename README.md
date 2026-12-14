@@ -2,7 +2,7 @@
 
 **CSE303 Algorithm Analysis course project · Research release v2.1**
 
-**Authors** Aysel Sude Aydoğan and Fatma Begüm Erdemir  
+**Authors** [Aysel Sude Aydoğan](https://github.com/ayselsudeaydogan) and [Fatma Begüm Erdemir](https://github.com/begumerdemir)  
 **Affiliation** Department of Software Engineering, Faculty of Engineering and Natural Sciences, Istanbul Health and Technology University, Istanbul, Türkiye
 
 [Read the manuscript](CSE303_GreenAI_v2_1.pdf) · [Download the PDF](https://github.com/ayselsudeaydogan/CSE303-GreenAI-Research/releases/download/v2.1/CSE303_GreenAI_v2_1.pdf) · [Download the complete public course ZIP](https://github.com/ayselsudeaydogan/CSE303-GreenAI-Research/releases/download/v2.1/CSE303_Course_v2_1_public.zip) · [Release v2.1](https://github.com/ayselsudeaydogan/CSE303-GreenAI-Research/releases/tag/v2.1)
